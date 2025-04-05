@@ -1,3 +1,8 @@
+> [!WARNING]
+> `nbfc-ac-event.rules` **can affect your boot speed and slow down the boot process. If you have this problem, use the smart script manually**.
+
+I will update this entire repository soon and fix the problems.
+
 # HP EliteBook Fan Control
 
 This repository contains scripts and configuration files to control the fan speed on HP EliteBook laptops, specifically tuned for the HP EliteBook 850 G5. The goal is to make the fans start at lower temperatures and run at higher speeds, especially during charging when the laptop gets hot.
@@ -19,7 +24,7 @@ Or see the [nbfc](https://github.com/hirschmann/nbfc) repository
 - `fan-auto.sh`: Simple script to set fans to automatic control mode
 - `nbfc-smart-control.service`: Systemd service that runs the smart fan control script
 - `nbfc-smart-control.timer`: Systemd timer that runs the script every 5 minutes
-- `99-nbfc-ac-event.rules`: Udev rules to run the script when AC power is connected/disconnected
+- `nbfc-ac-event.rules`: Udev rules to run the script when AC power is connected/disconnected
 - `HP EliteBook 850 G5.json`: NBFC configuration file for my laptop model
 
 ## Installation
@@ -72,7 +77,7 @@ chmod +x ~/bin/smart-fan-control.sh ~/bin/fan-high.sh ~/bin/fan-auto.sh
 sudo cp nbfc-smart-control.service nbfc-smart-control.timer /etc/systemd/system/
 
 # Copy udev rules
-sudo cp 99-nbfc-ac-event.rules /etc/udev/rules.d/
+sudo cp nbfc-ac-event.rules /etc/udev/rules.d/
 
 # Enable and start services
 sudo systemctl start nbfc_service
