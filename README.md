@@ -15,7 +15,7 @@ This solution uses `nbfc-linux` (NoteBook FanControl) which is a lightweight fan
 # Arch Linux (using an AUR helper like paru)
 paru -S nbfc-linux
 ```
-Or see the [nbfc](https://github.com/hirschmann/nbfc) repository
+Or see the [nbfc-linux](https://github.com/nbfc-linux/nbfc-linux) repository
 
 ## Files Included
 
